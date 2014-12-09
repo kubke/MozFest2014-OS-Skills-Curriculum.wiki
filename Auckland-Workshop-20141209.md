@@ -17,4 +17,8 @@ statements mentioned....
 - some people are more focused on achieving a good design vs getting results. Depends on individual.. 
 
 
-####Activity two 
+####Activity two start time 1:44
+
+Most people reused some combination of action/object that the wrote previously.
+
+#####Activity three start 1:54
