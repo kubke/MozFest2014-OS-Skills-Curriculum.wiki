@@ -39,3 +39,4 @@ Agreement on scope of the course.
 - university wide -  who decides and when
 - ground up, then meet to decide scope
 - who is the audience - is it one course (15 points) or flexible modules that can be built into other courses. 
+- create list of existing resources.
