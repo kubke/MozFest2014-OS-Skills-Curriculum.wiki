@@ -5,8 +5,9 @@ Digital summaries of the raw comments participants wrote down are available in t
 https://docs.google.com/spreadsheets/d/1AdCK4F9iMNxPPALEI2EufE6nBnWMSWfCYi2HprTCC0I/edit?usp=sharing
 
 
-####Activity One. start 1:15
-I <action> <object>...
+####Activity One. start 1:15pm
+#####I <action> <object>...
+
 (~5 minutes was adequate)
 (some confusion over the "roles" categories - eg too narrow, doesn't capture process)
 People had tags on board at 1:34pm
@@ -22,12 +23,15 @@ Some comments raised/discussed....
 
 
 ####Activity two start time 1:44
+##### I <action> <object> <because/to/in order/for the purpose etc..> 
 
 Most people reused some combination of action/object that the wrote previously.
 
-#####Activity three start 1:54
+####Activity three start 1:54
+##### Aspirational wishlist - I wish/would like my student to...
+ 
 It about a different mindset - when working with digital resources, how to plan, use. Also about how to share, communicate.
-There's know HOW to do something and knowing WHY we do something.
+There's know HOW to do something (eg use git) and knowing WHY we do something (why version control).
 
 (OH)...
 - My wish list is too long!
