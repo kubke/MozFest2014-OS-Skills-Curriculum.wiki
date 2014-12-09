@@ -6,7 +6,7 @@ https://docs.google.com/spreadsheets/d/1AdCK4F9iMNxPPALEI2EufE6nBnWMSWfCYi2HprTC
 
 
 ####Activity One. start 1:15pm
-#####I <action> <object>...
+#####I (action) (object)...
 
 (~5 minutes was adequate)
 (some confusion over the "roles" categories - eg too narrow, doesn't capture process)
@@ -23,7 +23,7 @@ Some comments raised/discussed....
 
 
 ####Activity two start time 1:44
-##### I <action> <object> <because/to/in order/for the purpose etc..> 
+##### I (action) (object) (because/to/in order/for the purpose etc..) 
 
 Most people reused some combination of action/object that the wrote previously.
 
