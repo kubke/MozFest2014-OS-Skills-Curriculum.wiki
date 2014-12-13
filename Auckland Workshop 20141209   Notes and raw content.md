@@ -4,6 +4,7 @@ Digital literacy for research
 Digital summaries of the raw comments participants wrote down are available in this google sheet
 https://docs.google.com/spreadsheets/d/1AdCK4F9iMNxPPALEI2EufE6nBnWMSWfCYi2HprTCC0I/edit?usp=sharing
 
+![by Cameron McLean](https://drive.google.com/file/d/0B9JILfhjJjW2cXlTaFRoQVpVeTA/view?usp=sharing)
 
 ####Activity One. start 1:15pm
 #####I (action) (object)...
