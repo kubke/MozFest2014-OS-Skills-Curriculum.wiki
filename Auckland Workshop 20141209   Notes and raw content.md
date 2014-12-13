@@ -4,7 +4,19 @@ Digital literacy for research
 Digital summaries of the raw comments participants wrote down are available in this google sheet
 https://docs.google.com/spreadsheets/d/1AdCK4F9iMNxPPALEI2EufE6nBnWMSWfCYi2HprTCC0I/edit?usp=sharing
 
-![by Cameron McLean](https://drive.google.com/file/d/0B9JILfhjJjW2cXlTaFRoQVpVeTA/view?usp=sharing)
+Emerging themes:
+
+Around Objects:
+
+![by Cameron McLean](https://lh3.googleusercontent.com/QQ5ilz8OCfGn_ub1Cgh9WrgX3bOUGjLL-O_D4c7FgDfA7xP_BTnMJanHXRbhSkO7b6-ZsDw-SVw=w1063-h476)
+
+Around Actions
+
+![By Cameron McLean](https://lh6.googleusercontent.com/ObefUO58hMbTxpsN6rV1ZZ17FyDFN3joRsl-VWMGlVgy1p-ZMghSSJn6s7c41P3w37XUmwkIgdc=w1063-h476)
+
+Around Context
+
+![By Cameron McLean](https://lh3.googleusercontent.com/heiHJ84QVhkx_BSm3ObLRtfDOcnHRjtkl-GLjIOLzLq-Qub98X1QHnaceMFc_2dlw8h5y-_RAE8=w1063-h476)
 
 ####Activity One. start 1:15pm
 #####I (action) (object)...
