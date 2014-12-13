@@ -1,5 +1,3 @@
-# eResearch Symposium Announcement - call for participation
-
 ## Themes
 * **Working together** on aligning longer term planning across institutions, infrastructures and with research communities.
 * **Training for researchers**, to make use of infrastructure capabilities and advanced tools and services to advance research
@@ -25,3 +23,28 @@ Submissions should focus on work currently underway or recently completed. Ideal
 * Cameron McLean (University of Auckland)
 
 ## Workshop Proposal
+/copy template/
+Title(Up to 10 words)
+Authors name(s)
+Organisation(s) 
+Authors Email(s) 
+
+
+ABSTRACT / INTRODUCTION 
+
+Academic Peer reviewed:   If you would like your submission to be peer reviewed by an academic panel, your abstract will need  to provide greater detail , abstracts should not be shorter than one page. 
+Non-academic peer reviewed:  If you do not wish for your submission to be peer reviewed a half page abstract is acceptable.
+ Please include any of the following points, but not limited to: 
+-	Background/Context
+-	Related work
+-	Method
+-	Results
+-	Conclusion
+-	Acknowledgments
+-	References 
+
+ABOUT THE AUTHOR(S)
+-	Name 
+-	Bio 
+
+
