@@ -12,11 +12,11 @@ Around Objects:
 
 Around Actions
 
-![By Cameron McLean](https://lh6.googleusercontent.com/ObefUO58hMbTxpsN6rV1ZZ17FyDFN3joRsl-VWMGlVgy1p-ZMghSSJn6s7c41P3w37XUmwkIgdc=w1063-h476)
+![actions wordcloud](https://dl.dropboxusercontent.com/u/28869791/actions.png)
 
 Around Context
 
-![By Cameron McLean](https://lh3.googleusercontent.com/heiHJ84QVhkx_BSm3ObLRtfDOcnHRjtkl-GLjIOLzLq-Qub98X1QHnaceMFc_2dlw8h5y-_RAE8=w1063-h476)
+![context wordcloud](https://dl.dropboxusercontent.com/u/28869791/context.png)
 
 ####Activity One. start 1:15pm
 #####I (action) (object)...
