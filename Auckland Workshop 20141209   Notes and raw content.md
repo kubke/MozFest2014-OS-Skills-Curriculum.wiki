@@ -7,7 +7,7 @@ https://docs.google.com/spreadsheets/d/1AdCK4F9iMNxPPALEI2EufE6nBnWMSWfCYi2HprTC
 Emerging themes:
 
 Around Objects:
-
+![object wordcloud](https://dl.dropboxusercontent.com/u/28869791/objects.png)
 ![by Cameron McLean](https://lh3.googleusercontent.com/QQ5ilz8OCfGn_ub1Cgh9WrgX3bOUGjLL-O_D4c7FgDfA7xP_BTnMJanHXRbhSkO7b6-ZsDw-SVw=w1063-h476)
 
 Around Actions
