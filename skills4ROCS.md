@@ -3,7 +3,7 @@ The skill categories emerged from the first Auckland workshop data, and a rough 
 
 The map becomes more specific as we branch out, with leaves eventually representing specific tools, activities, or concepts that can form the basis of learning activities for a course.
 
-Please add _any_ themes, skills, tools and concepts wherever you think they should be included - the idea is to capture the rich landscape first - we can prune it later to a more realistic set of topics and activities as the scope of the proposed course is refined... 
+Please add _any_ themes, skills, tools and concepts wherever you think they should be included - the idea is to capture the rich landscape first - we can prune it later to a more realistic set of topics and activities as the scope of the proposed course is refined... also note that not every student will need to hit every leaf of the branch - eg some might learn basics of either R OR Python depending on their context/discipline...etc.
 
 Click [here](https://coggle.it/diagram/548ea17019b5d8f44c09d1e5/84dc42fac0b8f3cb0c363d7ab9e2b5b037ac8cf5eb1f68e1b62e5c78fe20e6a7) to add to the map.
 
