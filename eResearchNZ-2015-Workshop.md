@@ -31,11 +31,13 @@ f.kubke@auckland.ac.nz, matt@creativecommons.org.nz, ca.mclean@auckland.ac.nz, n
 
 
 ABSTRACT 
-This workshop will explore what digital literacy looks like in a modern research environment.
+This workshop will explore what digital literacy looks like in a modern collaborative research environment. We expect students to be able use word processors and spreadsheets; but should students also understand the basics of data management, the command line, version control etc? We are part of a group designing a course (OER) on digital literacy for tertiary institutions targeted at students about to join a research group. 
+
+Workshop participants will be asked to: identify what an ideal digitally literate student looks like, identify the core attributes of digital research objects, analyze and hack on a proposed course structure, with an emphasis on identifying existing teaching resources. 
+
+All outputs of the workshop will be incorporated into the ongoing work which is licensed under CC-BY and can be found at https://github.com/kubke/MozFest2014-OS-Skills-Curriculum 
 
 
-Cheers
-Fabiana + Cameron
 Academic Peer reviewed:   If you would like your submission to be peer reviewed by an academic panel, your abstract will need  to provide greater detail , abstracts should not be shorter than one page. 
 Non-academic peer reviewed:  If you do not wish for your submission to be peer reviewed a half page abstract is acceptable.
  Please include any of the following points, but not limited to: 
