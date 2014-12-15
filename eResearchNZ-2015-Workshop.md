@@ -18,20 +18,24 @@ Submissions should focus on work currently underway or recently completed. Ideal
 
 # Proposal
 ## Contributors
-* M Fabiana Kubke (University of Auckland, Creative Commons Aotearoa New Zealand)
-* Matt McGregor (Creative Commons Aotearoa New Zealand)
-* Cameron McLean (University of Auckland)
 
 ## Workshop Proposal
-/copy template/
-Title(Up to 10 words)
-Authors name(s)
-Organisation(s) 
-Authors Email(s) 
+Digital Literacy for Reproducible, Open, Collaborative Science (ROCS)
+
+## Contributors
+M. Fabiana Kubke (1,), Matt McGregor(4), Cameron McLean(1), Nick Jones(3), Billy Meinke(4)
+
+University of Auckland, Creative Commons, NeSI, Creative Commons Aotearoa New Zealand 
+
+f.kubke@auckland.ac.nz, matt@creativecommons.org.nz, ca.mclean@auckland.ac.nz, n.jones@auckland.ac.nz 
 
 
-ABSTRACT / INTRODUCTION 
+ABSTRACT 
+This workshop will explore what digital literacy looks like in a modern research environment.
 
+
+Cheers
+Fabiana + Cameron
 Academic Peer reviewed:   If you would like your submission to be peer reviewed by an academic panel, your abstract will need  to provide greater detail , abstracts should not be shorter than one page. 
 Non-academic peer reviewed:  If you do not wish for your submission to be peer reviewed a half page abstract is acceptable.
  Please include any of the following points, but not limited to: 
