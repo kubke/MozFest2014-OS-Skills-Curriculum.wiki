@@ -17,17 +17,16 @@ Submissions should focus on work currently underway or recently completed. Ideal
 4. Submission template [Word file] (http://eresearch.us6.list-manage2.com/track/click?u=16e6cb3b8a0ab7d5e3c552153&id=5e97e15b45&e=08b8bfb275)
 
 # Proposal
-## Contributors
 
 ## Workshop Proposal
 Digital Literacy for Reproducible, Open, Collaborative Science (ROCS)
 
 ## Contributors
-M. Fabiana Kubke (1,), Matt McGregor(4), Cameron McLean(1), Nick Jones(3), Billy Meinke(4)
+M. Fabiana Kubke (1,4), Matt McGregor(4), Cameron McLean(1), Nick D. Jones(3), Billy Meinke(2)
 
-University of Auckland, Creative Commons, NeSI, Creative Commons Aotearoa New Zealand 
+(1)University of Auckland, (2)Creative Commons, (3)NeSI, (4)Creative Commons Aotearoa New Zealand 
 
-f.kubke@auckland.ac.nz, matt@creativecommons.org.nz, ca.mclean@auckland.ac.nz, n.jones@auckland.ac.nz 
+f.kubke@auckland.ac.nz, matt@creativecommons.org.nz, ca.mclean@auckland.ac.nz, n.jones@auckland.ac.nz, billy.meinke@creativecommons.org
 
 
 ABSTRACT 
@@ -38,19 +37,25 @@ Workshop participants will be asked to: identify what an ideal digitally literat
 All outputs of the workshop will be incorporated into the ongoing work which is licensed under CC-BY and can be found at https://github.com/kubke/MozFest2014-OS-Skills-Curriculum 
 
 
-Academic Peer reviewed:   If you would like your submission to be peer reviewed by an academic panel, your abstract will need  to provide greater detail , abstracts should not be shorter than one page. 
-Non-academic peer reviewed:  If you do not wish for your submission to be peer reviewed a half page abstract is acceptable.
- Please include any of the following points, but not limited to: 
--	Background/Context
--	Related work
--	Method
--	Results
--	Conclusion
--	Acknowledgments
--	References 
+ABOUT THE AUTHORS
 
-ABOUT THE AUTHOR(S)
--	Name 
--	Bio 
+M. Fabiana Kubke
+Neuroscientist at the University of Auckland and Chair of the Advisory Panel, Creative Commons Aotearoa New Zealand. 
+
+Matt McGregor
+Public Lead, Creative Commons Aotearoa New Zealand
+
+Cameron McLean
+PhD Candidate, Centre for eResearch, University of Auckland
+
+Nick D. Jones
+Director National e Science Infrastructure (NeSI)
+
+Billy Meinke
+Billy is a Community and Resource Developer at Creative Commons, supporting collaboration and knowledge sharing across all of CC’s initiatives.
+
+
+
+
 
 
