@@ -49,6 +49,8 @@ There's know HOW to do something (eg use git) and knowing WHY we do something (w
 (OH)...
 - My wish list is too long!
 
+####Board Snapshots:
+![](https://github.com/kubke/MozFest2014-OS-Skills-Curriculum/blob/master/University%20of%20Auckland/UOA%20Workshop%201%20files/DIG%20LIT%20UOA%20-%20wkshop1%20board/20141209_135623.jpg)
 ----
 Next steps
 
