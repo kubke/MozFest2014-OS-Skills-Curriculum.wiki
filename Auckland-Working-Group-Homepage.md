@@ -12,7 +12,7 @@ The University of Auckland Working Group is examining how to embed digital liter
 The "Digital Literacy" initiative began as a conversation at eResearch Symposium 2014 with Cameron McLean (U Auckland), Nick Jones (NeSI) and Kaitlin Thaney (Mozilla Science Labs) and inspired by Software Carpentry. 
 
 ![](https://c4.staticflickr.com/8/7340/16389787157_67e68b786a_k.jpg)
-
+<a href="url"><img src="https://c4.staticflickr.com/8/7340/16389787157_67e68b786a_k.jpg" align="left" height="48" width="48" ></a>
 # Contributors to the University of Auckland Project:
 * Fabiana Kubke
 * Cameron McLean
