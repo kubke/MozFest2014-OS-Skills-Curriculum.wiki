@@ -7,6 +7,8 @@ Add links to child pages related to Auckland activities here...
 
 [Skills map for ROCS](https://github.com/kubke/MozFest2014-OS-Skills-Curriculum/wiki/skills4ROCS)
 
+[20-20-2015 Meeting](https://github.com/kubke/MozFest2014-OS-Skills-Curriculum/wiki/20-02-2015-Meeting-Notes)
+
 # About:
 
 The University of Auckland Working Group is examining how to embed digital literacy in the Science Curriculum. The first workshop was modelled around the sprint session ran by Billy Meinke (Creative Commons HQ) and Fabiana Kubke (U of Auckland, Creative Commons Aotearoa New Zealand) at MozFest 2014, London. 
